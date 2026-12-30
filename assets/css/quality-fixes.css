@@ -20,3 +20,15 @@ section{scroll-margin-top:6rem}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   video[autoplay]{display:none}
 }
+
+/* Premium dark palette with restrained champagne-gold accents */
+:root{--cyan:#d8b66f;--blue:#a97b36;--glow:0 0 34px rgba(216,182,111,.16)}
+.topbar{border-color:rgba(216,182,111,.3);box-shadow:0 8px 40px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.12),0 0 25px rgba(216,182,111,.07)}
+.brand img{border-color:var(--cyan);box-shadow:0 0 15px rgba(216,182,111,.24)}
+.nav-links a:hover,.nav-links a.active{color:var(--cyan);text-shadow:0 0 14px rgba(216,182,111,.3)}
+.btn{border-color:var(--cyan);background:linear-gradient(115deg,#e6ca8d,#b88942);color:#10131a;box-shadow:0 0 22px rgba(216,182,111,.15)}
+.btn:hover{box-shadow:0 0 30px rgba(216,182,111,.3)}
+.highlight{color:var(--cyan);text-shadow:0 0 26px rgba(216,182,111,.14)}
+.project-type,.project-link,.footer-links a:hover{color:var(--cyan)}
+.service-icon{border-color:rgba(216,182,111,.28);background:rgba(216,182,111,.08);color:var(--cyan)}
+.service-card:hover,.case-card:hover,.card:hover,.project:hover{border-color:rgba(216,182,111,.5)}
